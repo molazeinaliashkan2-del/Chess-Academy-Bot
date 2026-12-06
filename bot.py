@@ -7,8 +7,8 @@ from datetime import datetime, timezone
 
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
-CHANNEL_ID = os.getenv("CHANNEL_ID", "@chess_academy_ir")
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+CHANNEL_ID = os.getenv("CHANNEL_ID") or "@chess_academy_ir"
+MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite"
 
 CATEGORIES = [
     "آموزش یک قانون پایه شطرنج با مثال روشن",
